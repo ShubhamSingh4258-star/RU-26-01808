@@ -1,39 +1,129 @@
 # RU-26-01808
-Practical 1 – Unit 1:
-HTML Fundamentals Create a Basic Personal Profile Webpage Requirements:
-A page title and main heading with your name.
-A paragraph describing yourself. 
-Three educational qualifications using an ordered list.
-Text formatting using bold, italic, and underline. 
-An HTML comment and proper HTML document structure.
-Practical 2 – Unit 2:
-HTML5 Web Page Development Create an Online Event Registration Page Requirements:
-Add a heading and a short description of a college event.
-Create form fields for participant name, email, phone number, and date of birth.
-Provide event-category selection using radio buttons or a dropdown list.
-Add a checkbox to accept the event terms and conditions. Include Submit and Reset buttons.
-Use suitable input types, labels, and required validation. 
-Practical 3 – Unit 3:
-CSS Design a Responsive Student Information Card 
-Requirements:Display student name, photograph, and course details. 
-Apply background colours, fonts, borders, and spacing.
-Use the CSS Box Model (margin, padding, and border). 
-Apply Flexbox or CSS Grid for layout.
-Add a hover effect to the student card.
-Use a media query to make the page responsive. 
-Practical 4 – Unit 4:
-JavaScript Fundamentals Create an Interactive Simple Calculator 
-Requirements:Create input fields to accept two numbers.
-Provide buttons for addition, subtraction, multiplication, and division.
-Write separate JavaScript functions to perform each calculation.
-Use conditional statements to prevent division by zero.
-Use addEventListener() to handle button clicks.
-Display the calculated result on the webpage using DOM methods. 
-Practical 5 – Unit 5: 
-Web Hosting and Deployment Design and Deploy a Personal Portfolio Website
-Requirements: Create a portfolio webpage using HTML and CSS. 
-Include About Me, Education, Skills, and Contact sections.
-Organize website files into suitable folders. Create a GitHub repository.
-Upload website files using Git or GitHub.
-Deploy the website using GitHub Pages.
-Test the published website and verify its accessibility.
+Web Development Laboratory – Practical Work
+
+Rungta International Skills University, Bhilai
+
+School of Computer Science and Engineering
+
+Course: Web Development (HTML, CSS and JavaScript)
+Course Code: RU-100-01-00002-V2
+Practical Set: Five Practicals (One from Each Unit)
+
+---
+
+About This Project
+
+This repository contains five practical assignments completed as part of the Web Development Laboratory. These practicals demonstrate the basic concepts of HTML, HTML5, CSS, JavaScript, and Web Hosting.
+
+List of Practicals
+
+Practical 1 – HTML Fundamentals
+
+Title: Basic Personal Profile Webpage
+
+- Created a personal profile webpage.
+- Added name and personal introduction.
+- Displayed educational qualifications using an ordered list.
+- Used bold, italic and underline formatting.
+- Included HTML comments and proper document structure.
+
+Practical 2 – HTML5 Web Page Development
+
+Title: Online Event Registration Page
+
+- Created a college event registration form.
+- Added name, email, phone number and date of birth fields.
+- Provided event category selection.
+- Added terms and conditions checkbox.
+- Included Submit and Reset buttons.
+- Used HTML5 input validation.
+
+Practical 3 – CSS
+
+Title: Responsive Student Information Card
+
+- Designed a student information card.
+- Added student name, photograph and course details.
+- Applied background colours, fonts and borders.
+- Used CSS Box Model.
+- Implemented Flexbox for layout.
+- Added hover effects and media queries.
+
+Practical 4 – JavaScript Fundamentals
+
+Title: Interactive Simple Calculator
+
+- Created a calculator using JavaScript.
+- Added two number input fields.
+- Implemented addition, subtraction, multiplication and division.
+- Used separate JavaScript functions.
+- Prevented division by zero.
+- Used addEventListener() and DOM methods to display results.
+
+Practical 5 – Web Hosting and Deployment
+
+Title: Personal Portfolio Website
+
+- Created a personal portfolio using HTML and CSS.
+- Added About Me, Education, Skills and Contact sections.
+- Organized website files.
+- Created a GitHub repository.
+- Uploaded project files to GitHub.
+- Deployed the website using GitHub Pages.
+
+---
+
+Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Visual Studio Code
+- Git and GitHub
+- GitHub Pages
+
+Project Structure
+
+Web-Development-Practicals/
+│
+├── practical1.html
+│
+├── practical2.html
+│
+├── practical3.html
+├── style.css
+│
+├── practical4.html
+├── script.js
+│
+├── practical5/
+│   ├── index.html
+│   └── style.css
+│
+└── README.md
+
+How to Run the Practicals
+
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open the required HTML file.
+4. Run it using the Live Server extension or a web browser.
+5. For Practical 5, open "index.html" to view the portfolio website.
+
+Learning Outcomes
+
+- Understanding HTML webpage structure.
+- Creating forms using HTML5.
+- Applying CSS styling and responsive design.
+- Implementing JavaScript functions and DOM manipulation.
+- Learning GitHub repository management and website deployment.
+
+Conclusion
+
+These five practical assignments helped develop fundamental web development skills using HTML, CSS and JavaScript. They also provided practical knowledge of GitHub and website hosting through GitHub Pages.
+
+---
+
+Submitted By: Shubham Singh
+Course: B.Tech – Computer Science and Engineering
+University: Rungta International Skills University, Bhilai
